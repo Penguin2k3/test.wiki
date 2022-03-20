@@ -6,6 +6,7 @@
 ## Heres a list of some of my friends
 - Nick
 - Myles
+[Myles](myles.md)
 - Ari
 - Mark
 - Joseph
